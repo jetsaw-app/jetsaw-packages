@@ -20,8 +20,9 @@ const PLUGIN_FIELDS = ["schema", "name", "version", "description", "protocol", "
 const PORTS = ["tracker", "forge"];
 const CAPABILITIES = [
   "tracker.read", "tracker.children", "tracker.versions", "tracker.release",
-  "tracker.history", "tracker.account", "tracker.comment", "tracker.priority",
-  "forge.read", "forge.review", "forge.threads", "forge.open", "forge.probe", "forge.connection",
+  "tracker.history", "tracker.account", "tracker.comment", "tracker.priority", "tracker.scopes",
+  "tracker.create", "tracker.update", "tracker.projects", "tracker.search", "tracker.finish",
+  "forge.read", "forge.review", "forge.threads", "forge.open", "forge.probe", "forge.connection", "forge.merge",
 ];
 
 const CONTENT = {

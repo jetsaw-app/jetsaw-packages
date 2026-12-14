@@ -54,12 +54,19 @@
           "tracker.account",
           "tracker.comment",
           "tracker.priority",
+          "tracker.scopes",
+          "tracker.create",
+          "tracker.update",
+          "tracker.projects",
+          "tracker.search",
+          "tracker.finish",
           "forge.read",
           "forge.review",
           "forge.threads",
           "forge.open",
           "forge.probe",
-          "forge.connection"
+          "forge.connection",
+          "forge.merge"
         ]
       }
     },
